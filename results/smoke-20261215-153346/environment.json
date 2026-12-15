@@ -1,0 +1,37 @@
+{
+  "started": "2026-12-15T15:33:46.770108",
+  "argv": [
+    "src/run_experiments.py",
+    "--mode",
+    "smoke",
+    "--workers",
+    "3"
+  ],
+  "os": "Windows-10-10.0.26300-SP0",
+  "cpu": "AMD Ryzen 9 7945HX with Radeon Graphics",
+  "ram_bytes": 16844886016,
+  "physical_cores": 16,
+  "logical_cpus": 32,
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "seed": 42,
+  "random_seed": "42 + machine index",
+  "workers": 3,
+  "epochs": 2,
+  "batch_size": 256,
+  "stride_train": 5,
+  "window": 30,
+  "optimizer": "Adam",
+  "lr": 0.001,
+  "threads": 1,
+  "split": "first floor(0.8*n) rows for model fitting",
+  "packages": {
+    "numpy": "2.2.1",
+    "scipy": "1.14.1",
+    "torch": "2.14.0",
+    "scikit-learn": "1.6.0",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.3",
+    "psutil": "7.2.2"
+  },
+  "wall_s": 26.03635639999993
+}

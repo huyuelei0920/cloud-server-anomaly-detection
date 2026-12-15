@@ -1,0 +1,8 @@
+{
+  "dataset_complete": true,
+  "no_nan_or_inf": true,
+  "zero_leakage_split": true,
+  "random_baseline_pa_illusion": true,
+  "reproducibility_check": true,
+  "monotonic_pa_k": true
+}

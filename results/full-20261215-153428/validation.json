@@ -1,0 +1,18 @@
+{
+  "files_checked": 112,
+  "threshold_rows": 672,
+  "oracle_dominance": true,
+  "max_raw_f1_error": 0.0,
+  "main_rows": 168,
+  "root_rows": 1308,
+  "sensitivity_window_rows": 96,
+  "sensitivity_joint_rows": 1512,
+  "sensitivity_pot_q_rows": 504,
+  "ablation_smoothing_rows": 504,
+  "timed_trials": 30,
+  "single_window_samples": 53760,
+  "max_inference_error": {
+    "PCA": 3.94945669224267e-09,
+    "Conv1D": 4.2871986405401685e-08
+  }
+}

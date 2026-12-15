@@ -1,0 +1,16 @@
+{
+  "Random_cal": 0.0,
+  "Random_test": 0.0,
+  "RollingZ_cal": 0.0,
+  "RollingZ_test": 0.0,
+  "PCA_cal": 0.0,
+  "PCA_test": 0.0,
+  "PCA_errors": 0.0,
+  "iForest_cal": 0.0,
+  "iForest_test": 0.0,
+  "Conv1D_cal": 0.0,
+  "Conv1D_test": 0.0,
+  "Conv1D_errors": 0.0,
+  "USAD_cal": 0.0,
+  "USAD_test": 0.0
+}

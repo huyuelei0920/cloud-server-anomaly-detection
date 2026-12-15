@@ -1,0 +1,10 @@
+{
+  "prevalence_macro": 0.042119365137533775,
+  "ap_macro": 0.04262214317321187,
+  "raw_macro": 0.0018913163222154454,
+  "expected_raw": 0.0018167605476754635,
+  "conditional_se": 0.0004843080147555031,
+  "pa_macro": 0.34964166168715793,
+  "literal_plan_raw_range_004_008": false,
+  "formula": "E[F1 | predicted count h, positives p, length n] = 2*p*h/(n*(p+h))"
+}

@@ -1,0 +1,12 @@
+.venv*/
+__pycache__/
+*.pyc
+*.partial/
+*.zip
+
+# Large raw/cached SMD dataset files (auto-downloaded via src/download_and_audit.py)
+data/*
+!data/data_audit.json
+!data/ServerMachineDataset/
+data/ServerMachineDataset/*
+!data/ServerMachineDataset/LICENSE
